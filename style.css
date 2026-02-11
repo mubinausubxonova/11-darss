@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /*barcha tomondan 0 qilib beradi*/
+    font-family: sans-serif;
+}
+/*1 chisi tag nomi bilan cssga chaqirish*/
+
+h1 {
+    color: red;
+}
+
+/*2 class nomi orqali html css chaqirish*/
+.class_h2 {
+    color: blue;
+}
+/*3 id orqali chaqirish*/
+#span_id {
+    color: green;
+}
+
+div {
+    background-color: blue;/*orqa fon rangi*/
+    width: 400px;/*uzunlik*/
+    height: 400px;/*balandlik*/
+    margin: 10px;/*har tarafdan suradi tashqaridan*/
+    padding: 20px;/*har tarafdan suradi ichidan*/
+    margin: 100px auto;/*tepadan 100px surasi va o'rtaga olib block elementga margin:auto bersak o'rtaga suriladi */
+}
+
+
+
+
